@@ -1,0 +1,41 @@
+# Ignore environment variables file
+.env
+
+# Ignore Python virtual environment
+.venv
+venv
+
+/temp_images
+
+.DS_Store
+
+# Ignore Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Ignore log files
+*.log
+
+# Ignore local configuration files
+*.local
+
+# Ignore IDE specific files (e.g., PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore coverage reports
+.coverage
+htmlcov/
+
+# Ignore distribution files
+dist/
+build/
+*.egg-info/
+
+# Ignore other temporary files
+*.tmp
+*.bak
+*.swp

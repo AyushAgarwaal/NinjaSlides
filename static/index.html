@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NinjaSlides</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <h1>NinjaSlides</h1>
+
+    <div class="btn-cont">
+        <button class="generate-btn" onclick="fetchSlides()">Generate Slides</button>
+        <button class="generate-btn" onclick="exportSlides()">Export MP4</button>
+        <button class="generate-btn" onclick="exportSlidesAsZip()">Export Slides as ZIP</button>
+    </div>
+
+    <!-- Slideshow Container -->
+    <div class="slideshow-container" id="slideshow"></div>
+
+    <div class="thumbnail-container" id="thumbnails"></div>
+
+    <div class="controls">
+        <button class="prev" onclick="changeSlide(1)" disabled>❮ Previous</button>
+        <button class="next" onclick="changeSlide(-1)" disabled>Next ❯</button>
+    </div>
+
+    <script src="./ninjaslides.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</body>
+
+</html>
