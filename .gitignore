@@ -2,7 +2,7 @@
 .env
 
 # Ignore Python virtual environment
-.venv
+.env
 venv
 
 /temp_images
